@@ -1,0 +1,54 @@
+/*Pagina principal*/
+@media(max-width: 900px){
+    #page-home{
+        background-position-x:78vw;
+
+    }
+    #page-home .content{
+        align-items:center;                                                       text-align:center;
+    }
+    #page-home header a{
+        position: absolute;
+        bottom:-100px ;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    #page-home main {
+        align-items: center;
+
+    }
+
+    #page-search-results .cards{
+        grid-template-columns: 1fr;
+    }
+
+    #page-search-results .cards img {
+        height: 250px;
+    }
+
+    #page-search-results header a,
+    #page-create-pont header a{
+        font-size: 0.01px;
+    }
+
+    #page-create-pont .field-group {
+        flex-direction: column;
+    }
+
+    #page-create-pont .field-group .field + .field{
+        margin-left: 0;
+    }
+
+}
+
+@media (min-width:1700px){
+    #page-home{
+        background-position-x: 40vh;
+    }
+}
+
+@media (max-height:760px){
+    #page-home{
+        background-position-y: 200px;
+    }
+}

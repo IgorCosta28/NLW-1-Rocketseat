@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style/main.css">
+    <link rel="stylesheet" href="style/create-pont.css">
+    <link rel="stylesheet" href="style/responsive.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Ubuntu:wght@700&display=swap" rel="stylesheet">
+
+    <title>Cria um ponto de coleta</title>
+</head>
+
+<body>
+
+    <div id="page-create-pont">
+    
+        {% include "partials/page-header.html" %}
+
+        <!-- <div class="content">
+            <header>
+                <img src="extras-aula-1/icones/logo.svg" alt="logo Marca">
+                <a href="/">
+                    <span></span>
+                    Volta para a home
+                </a>
+            </header>
+        </div> -->
+        
+
+        <form action="">
+
+            <h1>Cadastro do ponto de coleta</h1>
+
+            <fieldset>
+
+                <legend>
+                    <h2>Dados da Entidade</h2>
+                </legend>
+
+                <div class="field">
+
+                    <label for="name">Nome da Entidade</label>
+                    <input type="text" name="name" required>
+                    
+                </div>
+
+                <div class="field-group">
+
+                    <div class="field">
+
+                        <label for="address">Endereço</label>
+                        <input type="text" name="address" required>
+
+                    </div>
+                    <div class="field">
+
+                        <label for="address2">Número/Complemento</label>
+                        <input type="text" name="address2" required>
+
+                    </div>
+
+                </div>
+
+                <div class="field-group">
+
+                    <div class="field">
+
+                        <label for="state">Estado</label>
+                        <select name="uf" required>
+                            <option value="">Selecione um Estado</option>
+                        </select>
+
+                        <input type="hidden" name="state">
+
+                    </div>
+
+                    <div class="field">
+
+                        <label for="city">Cidade   </label>
+                        <select name="city" disabled required>
+                            <option value="">Selecione um Cidade</option>
+                        </select>
+
+                        <input type="hidden" name="city">
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>
+                    <h2>Itens de Coletas</h2>
+                </legend>
+
+                <div class="items-grid">
+
+                    <li data-id="1">
+                        <img src="extras-aula-1/icones/lampadas.svg" alt="Lâmpadas">
+                        <span>Lâmpadas</span>
+                    </li>
+
+                    <li data-id="2">
+                        <img src="extras-aula-1/icones/baterias.svg" alt="Pinhas e Baterias">
+                        <span>Pinhas e Baterias</span>
+                    </li>
+
+                    <li data-id="3">
+                        <img src="extras-aula-1/icones/papeis-papelao.svg" alt="Papéis de Papelão">
+                        <span>Papéis e Papelão</span>
+                    </li>
+
+                    <li data-id="4">
+                        <img src="extras-aula-1/icones/eletronicos.svg" alt="Resíduos Eletrônicos">
+                        <span>Resíduos Eletrônicos</span>
+                    </li>
+
+                    <li data-id="5">
+                        <img src="extras-aula-1/icones/organicos.svg" alt="Reíduos Orgânicos">
+                        <span>Reíduos Orgânicos</span>
+                    </li>
+
+                    <li data-id="6">
+                        <img src="extras-aula-1/icones/oleo.svg" alt="Óleo de Cozinha">
+                        <span>Óleo de Cozinha</span>
+                    </li>
+
+                </div>
+
+                <input type="hidden" name="items">
+
+            </fieldset>
+
+            <button type="submit">Cadastra ponto de coleta</button>
+
+        </form>
+    </div>
+<script src="js/create-pont.js"></script>
+</body>
+
+</html>

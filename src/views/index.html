@@ -1,0 +1,45 @@
+{% extends "layout.html" %}
+{# Essa pagina ira herdar da pagina layout #}
+
+{% set pageId = "page-home" %}{#Cria uma variavel #}
+
+{% block style %}
+    <link rel="stylesheet" href="style/home.css">
+    <link rel="stylesheet" href="style/modal.css">
+{% endblock style %}
+
+{# <div id="page-home"> #}
+
+
+
+{% block content %}
+    <div class="content">
+        <header>
+            <img src="extras-aula-1/icones/logo.svg" alt="logo Marca">
+            <a href="/create-pont">
+                <span></span>
+                Cadastra ponto de coleta
+            </a>
+        </header>
+
+        <main>
+            <h1>Seu marketplace de caleta de resíduos</h1>
+
+            <p>Ajudamos pessoas a encontra pontos de coletas de forma eficiente</p>
+
+            <a href="#">
+                <span></span>
+                <strong>Pesquisa ponto de coleta</strong>
+            </a>
+        </main>
+
+    </div>
+{% endblock content %}
+
+{% block modal %}
+    {%include "partials/modal.html"%}
+{% endblock modal %}
+
+{% block script %}
+    <script src="js/index.js"></script>
+{% endblock script %}
